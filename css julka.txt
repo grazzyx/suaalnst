@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap');
+
+body {
+    background: example;
+    font-family: "Emilys Candy", serif;
+        color: example; #251b15
+}
+
+body{
+  background: url('https://file.garden/aJ4_jURaRB8KTspg/Untitled325_20260710010309.png') center center fixed !important;
+  color: rgba(37,29,21,0.84) !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+  background-position: center !important;
+  -webkit-background-size: cover !important;
+  background-size: cover !important;
+}
+
+body, * {
+  cursor: url('https://cdn.cursors-4u.net/css-previews/cute-line-smiley-85dba348-css.webp'), auto !important;
+}
+a, button, [role="button"] {
+  cursor: url('https://cdn.cursors-4u.net/css-previews/winking-line-smiley-293259a1-css.webp'), pointer !important;
+}
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+  content: url("https://file.garden/aJ4_jURaRB8KTspg/Untitled326_20260710011718.png") !important;
+  width: 192px !important;
+    position: relative;
+    top: -25%;
+}
+    
+div.container.main {
+    background: rgba(229,227,206,0.44) !important;
+    border: 4px double rgba(37,28,21,0.78) !important;
+    border-left: none !important;
+}
+
+.navbar {
+    background: rgba(179,172,154,0.81) !important;
+    border: 1px rgba(179,172,154,0.43)473825 !important;
+    border-bottom: none !important;
+    border-top: none !important;
+    border-right: none !important;
+    box-shadow: none !important;
+    font-family: 'DynaPuff',;
+}
+
+.navbar li a {
+    color: #473825 !important;
+}rgba(71,56rgba(71,56,37,0.75)
+
+.navbar li a:hover {
+    background: #251b15 !important;
+}
+
+/* width */
+::-webkit-scrollbar {
+   width: 12px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+   background: #e5e3ce;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+   background: #473825;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+   background: #251b15;
+}
+
+.breadcrumb {
+background: #b3ac9a !important;
+color: #e5e3ce !important;
+border: 1px solid #251b15 !important;
+}
+
+.feature {
+background: #473825 !important;
+color: #473825 !important;
+border: 1px solid #251b15 !important;
+}
+.topbar {
+background: #350306 !important;
+color: #FFFFFF !important;
+border: 1px solid #000000 !important;
+border-top: none !important;
+border-bottom: 4px solid #000000 !important;
+}
+
+.sidebar {
+background: #e5e3ce !important;
+color: #b3ac9a !important;
+border: none !important;
+}
+
+.panel {
+background: #d8d6c0   !important;
+border: none !important;
+box-shadow: none !important;
+}
+
+.chat_light {
+background: none !important;
+color: #e5e3ce !important;
+border: none !important;
+text-align: center !important;
+}
+
+.chat_dark {
+background: none !important;
+color: #b3ac9a !important;
+border: none !important;
+text-align: center !important;
+}
+
+h1 {
+text-align: center !important;
+color: #FFFFFF !important;
+font-family: 'Lucida Sans Unicode' !important;
+}
+
+h3 {
+text-align: center !important;
+color: #FFFFFF !important;
+font-family: 'Lucida Sans Unicode' !important;
+}
+
+.top {
+background: #350306 !important;
+color: #FFFFFF !important;
+border: 1px solid #000000 !important;
+text-align: center !important;
+font-family: 'Lucida Sans Unicode' !important;
+}
+
+th {
+background: #350306 !important;
+color: #FFFFFF !important;
+border: 1px solid #000000 !important;
+text-align: center !important;
+font-family: 'Lucida Sans Unicode' !important;
+}
+
+.bottom {
+background: #350306 !important;
+color: #FFFFFF !important;
+border: 1px solid #000000 !important;
+text-align: center !important;
+font-family: 'Lucida Sans Unicode' !important;
+}
+
+.left {
+background: #350306 !important;
+color: #FFFFFF !important;
+border: 1px solid #000000 !important;
+text-align: center !important;
+font-family: 'Lucida Sans Unicode' !important;
+}
+
+td {
+background: #EF9E92 !important;
+color: #FFFFFF !important;
+border: none !important;
+}
